@@ -1,0 +1,29 @@
+ @import "tailwindcss";
+
+ @theme{
+    
+   --color-Navy-950: hsl(233, 47%, 7%);
+   --color-Blue-950: hsl(244, 37%, 16%);
+   --color-Purple-500: hsl(277, 64%, 61%);
+   --color-White-1: hsl(0, 0%, 100%);
+   --color-White-2: hsla(0, 0%, 100%, 0.75);
+   --color-White-3: hsla(0, 0%, 100%, 0.6);
+   --font-inter: "inter";
+   --font-Lexend-Deca: "Lexend-Deca";
+ }
+
+@font-face {
+  font-family: inter;
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("../assets/fon/Inter/Inter-VariableFont_opsz,wght.ttf") format("woff2");
+}
+
+@font-face {
+  font-family: Lexend-Deca;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/fon/Lexend_Deca/LexendDeca-VariableFont_wght.ttf") format("woff2");
+}

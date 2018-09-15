@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+   <link href="./src/output.css" rel="stylesheet">
+
+  <title>Frontend Mentor | Stats preview card component</title>
+ 
+</head>
+<body class="bg-Navy-950 text-[.9375rem] text-White-1 
+       h-screen grid place-content-center font-inter">
+<menu>
+  <div class="bg-Blue-950 w-[320px] rounded-[6px] overflow-hidden 
+   xl:flex xl:flex-row-reverse xl:w-[1100px]">
+
+  
+   <picture class="relative xl:flex-1">  <!-- seccion 1 -->
+    <source media="(max-width:1280px)" srcset="./assets/images/image-header-mobile.jpg">
+
+    <source media="(min-width:1281px)" srcset="./assets/images/image-header-desktop.jpg">
+
+    <img class="" src="./assets/images/image-header-mobile.jpg" alt="image header mobile">
+    <div class="bg-purple-900/50 h-full w-full absolute top-0"></div>
+   </picture> 
+   
+
+   <div class="pt-10  px-[32px] pb-8 text-center xl:flex-1 
+          xl:text-left xl:pt-[60px]"> <!-- seccion 2 --> 
+
+    <h1 class="text-[1.7rem]/[2rem]  font-bold mb-4
+         xl:text-[2.4rem]/[2.9rem] xl:w-[385px]
+         xl:mb-6 xl:ml-10" > Get 
+      <span class="text-Purple-500"> insights </span> that help your business grow. </h1> 
+
+   <p class="text-White-2 mb-10 xl:ml-10
+      xl:mb-16  xl:w-[385px] xl:leading-6"> Discover the benefits of data analytics and
+     make better decisions regarding revenue, customer 
+     experience, and overall efficiency.</p>
+
+    <div class="xl:flex xl:place-content-between   
+          xl:w-[350px] xl:ml-10">
+      <div class="mb-6">
+       <p class="text-2xl font-bold mb-1.5"> 10k+ </p>
+       <p class="font-Lexend-Deca text-White-3 uppercase text-[.75rem] tracking-wider">companies </p> 
+      </div>
+      
+      <div class="mb-6">
+        <p class="text-2xl font-bold mb-1.5"> 314 </p>
+        <p class="font-Lexend-Deca text-White-3 uppercase text-[.75rem] tracking-wider"> templates </p>
+      </div>
+      
+      <div class="">
+        <p class="text-2xl font-bold mb-1.5 uppercase"> 12m+ </p>
+        <p class="font-Lexend-Deca text-White-3 uppercase text-[.75rem] tracking-wider"> queries</p>
+      </div>
+     </div>
+
+    </div>
+  </div>
+ </menu>
+</body>
+</html>
